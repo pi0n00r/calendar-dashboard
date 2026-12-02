@@ -1,0 +1,5 @@
+/vendor/
+/.phpunit.cache/
+/build/
+/calendar_dashboard.key
+/calendar_dashboard.crt
